@@ -1,0 +1,16 @@
+numpy>=1.26,<2.3
+scipy
+pandas==2.2.3
+cython
+pyarrow>=17,<24
+SQLAlchemy>=2,<3
+duckdb>=1.2,<2
+openpyxl
+tables
+dask[dataframe,distributed]==2024.12.1
+modin[dask]==0.32.0
+nbformat
+ipykernel
+setuptools
+nbclient
+jupyterlab
